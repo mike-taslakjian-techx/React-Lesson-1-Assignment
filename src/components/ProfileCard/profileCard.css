@@ -1,0 +1,17 @@
+.card {
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 3px;
+}
+
+.card img {
+    width: 280px;
+}
+
+.card h1 {
+    font-size: 1.6rem;
+}
